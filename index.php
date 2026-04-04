@@ -1,6 +1,5 @@
 <?php
 
-// Simular ruta tipo GET /nombres
 $request = $_SERVER['REQUEST_URI'];
 
 if ($request == '/nombres') {
@@ -49,7 +48,7 @@ if ($request == '/nombres') {
         }
     }
 
-    // Mostrar resultado en JSON
+    // Mostrar resultado 
     header('Content-Type: application/json');
     echo json_encode($resultado, JSON_PRETTY_PRINT);
 
