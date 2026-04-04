@@ -2,7 +2,8 @@
 
 $request = $_SERVER['REQUEST_URI'];
 
-if ($request == '/nombres') {
+// Detecta si la URL contiene /nombres
+if (strpos($request, '/nombres') !== false) {
 
     // 100 nombres
     $nombres = [
@@ -48,7 +49,6 @@ if ($request == '/nombres') {
         }
     }
 
-    // Mostrar resultado 
     header('Content-Type: application/json');
     echo json_encode($resultado, JSON_PRETTY_PRINT);
 
